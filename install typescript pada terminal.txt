@@ -1,0 +1,5 @@
+1. instalasi ketik pada terminal : npm install -g typescript
+2. cek versi typescript : tsc -v
+3. cara menjalankan kode pada main.tsc ketikan pada terminal : tsc main.ts
+4. kalau mau setiap update pada main.ts reload otomatis ketikan : tcs main.ts -w
+5. jika ingin terstruktur gunakan tsc --init
